@@ -1,0 +1,8 @@
+{
+  "name": "data-compliance-check",
+  "description": "在写入或提交爬取的原始数据前，检查是否包含敏感凭证或付费 API key 的简单钩子示例。
+  注意：这是示例配置，需在 CI 或本地钩子中实现实际检查脚本。",
+  "when": ["pre-commit", "pre-push", "pre-write"],
+  "command": "sh .github/hooks/check_data_compliance.sh",
+  "exit_on_fail": true
+}
